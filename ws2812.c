@@ -423,7 +423,7 @@ static int ws2812_probe(struct platform_device *pdev)
 	/* get parameters from device tree */
 	of_property_read_u32(node, "rpi,invert", &state->invert);
 	of_property_read_u32(node, "rpi,num_leds", &state->num_leds);
-        of_property_read_u32(node, "rpi,peri_phys_base", (u32 *)&peri_phys_base);
+	of_property_read_u32(node, "rpi,peri_phys_base", (u32 *)&peri_phys_base);
 
 	state->pixbuf = kmalloc(state->num_leds * sizeof(int), GFP_KERNEL);
 	if(state->pixbuf == NULL)
