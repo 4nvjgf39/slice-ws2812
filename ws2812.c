@@ -365,9 +365,9 @@ static int ws2812_probe(struct platform_device *pdev)
 		.src_addr = 0,
 	};
 	
-	/* CM3 (BCM2837) ARM physical peripheral base; DMA needs the physical
+	/* ARM physical peripheral base; DMA needs the physical
 	* address here, not the VideoCore bus address used elsewhere. 
-	* load the address from the device tree in the probe function */
+	* Load the address from the device tree. */
 	phys_addr_t peri_phys_base;
 
 	if(node == NULL)
