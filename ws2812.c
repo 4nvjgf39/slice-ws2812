@@ -238,7 +238,7 @@ static ssize_t ws2812_write(struct file *filp, const char __user *buf,
 
 static const struct file_operations ws2812_fops = {
 	.owner = THIS_MODULE,
-	.llseek = no_llseek,
+	.llseek = NULL,
 	.write = ws2812_write,
 	.open = ws2812_open,
 };
