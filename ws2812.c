@@ -111,7 +111,7 @@ static int issue_dma(struct ws2812_state *state, uint8_t *buffer, size_t length)
 	}
 
 	desc = dmaengine_prep_slave_single(state->dma_chan, transfer.dma_addr,
-					  transfer.length, DMA_TO_DEVICE,
+					  transfer.length, DMA_MEM_TO_DEV,
 					  DMA_PREP_INTERRUPT);
 	if (!desc) {
 		dev_err(transfer.dev, "Failed to prep the DMA transfer\n");
